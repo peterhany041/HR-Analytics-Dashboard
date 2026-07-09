@@ -3,10 +3,10 @@
 <p align="center">
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=mysql&logoColor=white)
 ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge)
 ![DAX](https://img.shields.io/badge/DAX-512BD4?style=for-the-badge)
-![MIT License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+![Data Analytics](https://img.shields.io/badge/Data_Analytics-4285F4?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 </p>
 
@@ -14,9 +14,20 @@
 
 # 📌 Project Overview
 
-This project presents an interactive **HR Analytics Dashboard** developed using **Microsoft Power BI** to help HR professionals analyze workforce data, monitor employee attrition, evaluate job satisfaction, and support data-driven decision-making.
+This project is an interactive **HR Analytics Dashboard** developed using **Microsoft Power BI** to analyze workforce data and provide meaningful insights into employee attrition, retention, job satisfaction, and workforce demographics.
 
-The dashboard transforms raw employee data into clear, actionable insights through interactive visualizations and KPIs.
+The dashboard enables HR professionals and business leaders to make data-driven decisions through interactive reports and visualizations.
+
+---
+
+# 🚀 Live Dashboard
+
+👉 **View the Interactive Power BI Report**
+
+**Power BI:**  
+https://app.powerbi.com/groups/me/reports/a6f8b7ea-9218-4aa6-9e2c-83fddb2739ac/5e534108ec488465c3c8?experience=power-bi
+
+> **Note:** Access to the report may require the appropriate Power BI permissions.
 
 ---
 
@@ -42,8 +53,8 @@ The dashboard transforms raw employee data into clear, actionable insights throu
 
 - Project Overview
 - Business Problem
-- Dashboard Features
 - Tools & Technologies
+- Dashboard Features
 - Dashboard KPIs
 - Key Insights
 - Business Impact
@@ -57,16 +68,16 @@ The dashboard transforms raw employee data into clear, actionable insights throu
 
 # 🎯 Business Problem
 
-Organizations need to understand the main factors influencing employee attrition and satisfaction.
+Employee attrition is one of the biggest challenges organizations face.
 
-This dashboard helps answer important HR questions such as:
+This dashboard helps answer important business questions:
 
-- Which employees are most likely to leave?
+- Which employees are more likely to leave?
 - Which departments have the highest job satisfaction?
-- Does overtime affect employee satisfaction?
-- Which income groups have the highest attrition?
+- Does overtime impact employee satisfaction?
+- Which income categories experience the highest attrition?
 - Does promotion reduce employee turnover?
-- Which job levels experience the highest attrition?
+- Which job levels have the highest attrition?
 
 ---
 
@@ -83,23 +94,21 @@ This dashboard helps answer important HR questions such as:
 
 # 📊 Dashboard Features
 
-## 🏠 Overview Dashboard
+### Overview Dashboard
 
-- Employee Overview KPIs
-- Employee Retention Rate
+- Employee KPIs
 - Attrition Analysis
+- Retention Rate
 - Gender Distribution
-- Attrition by Job Level
 - Attrition by Risk Level
-- Distance from Office
+- Attrition by Job Level
+- Monthly Income Categories
 - Promotion Status
-- Income Category
-- Employee Tenure
-- Interactive Filters
+- Distance from Home
+- Employee Tenure Groups
+- Interactive Slicers
 
----
-
-## 📈 Advanced Analytics Dashboard
+### Advanced Analytics Dashboard
 
 - Average Job Satisfaction
 - Average Work-Life Balance
@@ -121,7 +130,7 @@ This dashboard helps answer important HR questions such as:
 | Total Employees | **1,470** |
 | Attrition Employees | **237** |
 | Attrition Rate | **16.12%** |
-| Employee Retention | **83.88%** |
+| Employee Retention Rate | **83.88%** |
 | Average Employee Age | **37 Years** |
 | Male Employees | **60%** |
 | Female Employees | **40%** |
@@ -132,39 +141,39 @@ This dashboard helps answer important HR questions such as:
 
 ### Employee Attrition
 
-- Entry-level employees have the highest turnover.
-- Low-income employees account for most attrition cases.
-- Recently promoted employees have the lowest attrition.
+- Entry-level employees experience the highest attrition.
+- Employees with lower income have a higher turnover rate.
+- Recently promoted employees are more likely to stay.
 
 ### Employee Satisfaction
 
-- Sales Department records the highest average job satisfaction.
-- Healthcare Representatives have the highest satisfaction among all job roles.
-- Overtime employees show different satisfaction patterns compared to employees who do not work overtime.
+- Sales Department shows the highest average job satisfaction.
+- Healthcare Representatives have the highest satisfaction among job roles.
+- Employees working overtime exhibit different satisfaction trends compared to non-overtime employees.
 
-### Workforce Analysis
+### Workforce Overview
 
 - Employee retention exceeds **83%**.
-- Most employees live close to their workplace.
-- Male employees represent approximately **60%** of the workforce.
+- Most employees live close to the workplace.
+- Male employees account for approximately **60%** of the workforce.
 
 ---
 
 # 💼 Business Impact
 
-This dashboard enables HR teams to:
+This dashboard helps organizations:
 
-- Monitor employee turnover.
-- Improve employee retention strategies.
+- Reduce employee turnover.
+- Improve retention strategies.
+- Monitor workforce satisfaction.
 - Identify high-risk employee groups.
-- Analyze workforce satisfaction.
-- Support strategic HR decisions through data.
+- Support strategic HR decision-making.
 
 ---
 
 # 📂 Dataset
 
-The dataset includes employee information such as:
+The dataset includes:
 
 - Employee Demographics
 - Department
@@ -185,11 +194,11 @@ The dataset includes employee information such as:
 - Data Cleaning
 - Power Query
 - Data Modeling
-- DAX Measures
-- KPI Design
+- DAX
+- KPI Development
 - HR Analytics
 - Data Visualization
-- Interactive Dashboard Design
+- Dashboard Design
 - Business Intelligence
 - Data Storytelling
 
@@ -198,10 +207,10 @@ The dataset includes employee information such as:
 # 🚀 Future Improvements
 
 - Employee Attrition Prediction using Machine Learning
-- HR Forecasting
-- Predictive Analytics
-- Automated HR Reporting
+- Predictive HR Analytics
+- Workforce Forecasting
 - Streamlit Web Application
+- Automated HR Reports
 
 ---
 
@@ -210,14 +219,15 @@ The dataset includes employee information such as:
 ```text
 HR-Analytics-Dashboard
 │
-├── Dashboard
+├── Dashboard/
 │   └── HR Analytics Dashboard.pbix
 │
-├── Dataset
+├── Dataset/
 │   └── HR_Analytics.csv
 │
-├── Dashboard Overview.png
-├── Advanced Analytics.png
+├── Images/
+│   ├── Dashboard Overview.png
+│   └── Advanced Analytics.png
 │
 └── README.md
 ```
@@ -232,7 +242,7 @@ HR-Analytics-Dashboard
 
 📊 Data Analyst | Machine Learning Enthusiast
 
-### Connect with Me
+### 📫 Connect with Me
 
 - 💼 LinkedIn: https://www.linkedin.com/in/peter-hany-08852...
 - 📧 Email: peterhany041@gmail.com
@@ -241,6 +251,6 @@ HR-Analytics-Dashboard
 
 <p align="center">
 
-⭐ If you found this project useful, consider giving it a Star!
+⭐ **If you found this project useful, please consider giving it a Star!**
 
 </p>
